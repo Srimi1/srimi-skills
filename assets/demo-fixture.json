@@ -1,0 +1,23 @@
+{
+  "models": ["mock/forecaster", "mock/operator", "mock/researcher"],
+  "chairman_model": "mock/chairman",
+  "title_model": "mock/titler",
+  "responses": {
+    "mock/forecaster": [
+      "Start with a paid workshop. It validates willingness to pay before you commit to the full course. Set an enrollment floor based on facilitator time and acquisition cost.",
+      "Response A connects price to real demand. Response B supplies the implementation plan. Response C adds a useful comparison group.\n\nFINAL RANKING:\n1. Response B\n2. Response A\n3. Response C"
+    ],
+    "mock/operator": [
+      "Run one workshop with a defined outcome and a fixed number of seats. Collect payment by a single deadline. Measure registrations, attendance, and how many attendees request a follow-on course.",
+      "Response A has the strongest decision rule. Response B explains what to measure. Response C would add useful detail if recruitment allowed it.\n\nFINAL RANKING:\n1. Response A\n2. Response B\n3. Response C"
+    ],
+    "mock/researcher": [
+      "Interview five prospective buyers about their urgency, then offer all of them the same paid workshop. Compare what people say they would buy with who actually pays.",
+      "Response B translates the decision into measurable evidence. Response C checks stated demand against behavior. Response A needs actual cost figures.\n\nFINAL RANKING:\n1. Response B\n2. Response C\n3. Response A"
+    ],
+    "mock/chairman": [
+      "Run one paid workshop before building the full course. Define a measurable outcome and an enrollment floor, then set a payment deadline. Use registrations, attendance, and follow-on requests to decide whether the course merits investment."
+    ],
+    "mock/titler": ["Workshop Launch Decision"]
+  }
+}
