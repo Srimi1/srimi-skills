@@ -1,0 +1,28 @@
+{
+  "judge_models": ["mock/regulatory", "mock/commercial", "mock/growth"],
+  "customer_model": "mock/customer",
+  "chair_model": "mock/chair",
+  "title_model": "mock/titler",
+  "comfort_threshold": 7,
+  "responses": {
+    "mock/regulatory": [
+      "Separate core service consent from optional analytics or third-party processing consent. Disclose external vendors, processing regions, and retention periods clearly. Include a reachable privacy/support contact with stated acknowledgement and resolution timelines. [VERIFY BEFORE PUBLISH: confirm vendor DPA terms].",
+      "Proposal A supplies the clearest regulatory and consent separation. Proposal B protects cancellation and billing disputes well. Proposal C leads with trust and plain language.\n\nSCORES:\nProposal A: legal=9, accuracy=9, growth=7, clarity=8, comfort=8\nProposal B: legal=8, accuracy=8, growth=7, clarity=7, comfort=7\nProposal C: legal=7, accuracy=8, growth=9, clarity=9, comfort=9\n\nBOARDROOM RANKING:\n1. Proposal A\n2. Proposal C\n3. Proposal B"
+    ],
+    "mock/commercial": [
+      "Send a reminder before any trial converts to a paid plan, allow one-click cancellation matching sign-up friction, and refund duplicate charges or failed service deliveries promptly. Preserve user ownership of uploaded content and exclude indirect losses only to the maximum extent permitted by applicable law.",
+      "Proposal A addresses consent hygiene. Proposal B prevents billing disputes without predatory forfeiture. Proposal C turns clarity into signup trust.\n\nSCORES:\nProposal A: legal=9, accuracy=8, growth=7, clarity=8, comfort=8\nProposal B: legal=8, accuracy=9, growth=8, clarity=8, comfort=8\nProposal C: legal=7, accuracy=8, growth=9, clarity=9, comfort=9\n\nBOARDROOM RANKING:\n1. Proposal B\n2. Proposal C\n3. Proposal A"
+    ],
+    "mock/growth": [
+      "Start every policy with a 60-second Plain-English Promise and a What We Do / What We Never Do table: transparent pricing, easy export and cancellation, zero selling of customer data, and clear human control over every purchase or permission.",
+      "Proposal C maximizes customer comfort and conversion while staying truthful. Proposal A nails regulatory consent. Proposal B protects billing fairness.\n\nSCORES:\nProposal A: legal=8, accuracy=8, growth=8, clarity=8, comfort=8\nProposal B: legal=8, accuracy=8, growth=8, clarity=8, comfort=8\nProposal C: legal=8, accuracy=8, growth=10, clarity=10, comfort=9\n\nBOARDROOM RANKING:\n1. Proposal C\n2. Proposal A\n3. Proposal B"
+    ],
+    "mock/customer": [
+      "Proposal C feels honest and human—I immediately understand what happens to my data and how to leave. Proposal B's trial-reminder and failed-delivery refund rules make paying feel safe. Proposal A reassures me I can reach a real person with a clear response time. I would feel comfortable signing up once all three are combined in plain language.\n\nCUSTOMER AUDIT:\nCOMFORT SCORE: 8\nPREFERRED PROPOSAL: Proposal C\nDEALBREAKERS:\n- None\nCUSTOMER VERDICT: APPLICABLE"
+    ],
+    "mock/chair": [
+      "Final Applicable Policy Summary: Lead with a 60-second Plain-English Promise and a What We Do / What We Never Do table (Proposal C). Pair separate core and optional consents plus a reachable support/privacy contact SLA (Proposal A) with pre-renewal trial reminders, one-click cancellation, and prompt refunds for duplicate or failed deliveries (Proposal B). [VERIFY BEFORE PUBLISH: confirm vendor DPA terms and applicable local renewal laws]."
+    ],
+    "mock/titler": ["Trial & Privacy Policy"]
+  }
+}
